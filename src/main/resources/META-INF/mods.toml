@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="companionbot"
+version="1.0.0"
+displayName="Companion Bot"
+description="Sahibinin ogrettigi esyalari ve tus guclerini kullanan yardimci."
+[[dependencies.companionbot]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.companionbot]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.companionbot]]
+modId="curios"
+mandatory=true
+versionRange="[5.9,)"
+ordering="AFTER"
+side="BOTH"
